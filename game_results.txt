@@ -1,0 +1,2 @@
+Word: apple, Time: 5.55 seconds, Attempts left: 4
+Word: python, Time: 3.50 seconds, Attempts left: 5
